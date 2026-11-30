@@ -35,17 +35,6 @@
   <a href="https://github.com/0akh?tab=repositories">Tüm projelerimi incele →</a>
 </p>
 
-## GitHub istatistikleri
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0akh&show_icons=true&hide_border=true&theme=transparent&title_color=E63946&icon_color=E63946" alt="GitHub istatistikleri"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0akh&layout=compact&hide_border=true&theme=transparent&title_color=E63946" alt="En çok kullanılan diller"/>
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=0akh&hide_border=true&theme=transparent&ring=E63946&fire=E63946&currStreakLabel=E63946" alt="GitHub katkı serisi"/>
-</p>
-
 ---
 
 <p align="center">
