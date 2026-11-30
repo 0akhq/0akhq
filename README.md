@@ -39,7 +39,7 @@
 
 
 <p align="center">
-  <img src="43d8d650ed908bcc3c20da9ba8bf65ad.jpg" width="100%" alt="Fatih — yazılım geliştirici, siber güvenlik ve sistemler"/>
+  <img src="43d8d650ed908bcc3c20da9ba8bf65ad.jpg" width="40%" alt="Fatih — yazılım geliştirici, siber güvenlik ve sistemler"/>
 </p>
 
 
