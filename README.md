@@ -41,7 +41,7 @@
 
 <p align="center">
   <img
-    src="assets/ataturk-imza-banner.png"
+    src="ataturk-imza-banner.png"
     width="100%"
     alt="Şanlı Başöğretmen Gazi Mustafa Kemal Atatürk'ün imzası"
   />
